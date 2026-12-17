@@ -492,25 +492,26 @@ a { color: inherit; }
 .ki-rahmen { position: relative; }
 .ki-marke {
   position: absolute; z-index: 5;
-  padding: 5px 9px 4px; border-radius: 999px;
-  font: 700 .64rem/1 var(--text); letter-spacing: .14em; text-transform: uppercase; white-space: nowrap;
-  color: var(--elfenbein); background: rgba(15, 13, 12, .74);
-  border: 1px solid rgba(242, 237, 227, .24);
-  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+  /* ohne Kasten, nur leise Schrift wie ein Bildnachweis; der weiche Schatten hält sie auf hellen Bildern lesbar */
+  font: 500 .56rem/1 var(--text); letter-spacing: .12em; text-transform: uppercase; white-space: nowrap;
+  color: rgba(242, 237, 227, .62); text-shadow: 0 0 6px rgba(15, 13, 12, .6);
   pointer-events: none;
 }
-.ki-rahmen .ki-marke { left: 10px; top: 10px; }
-.ki-marke-ecke { left: 14px; top: 14px; }
-.ki-marke-strike { right: var(--rand); top: 84px; }
-.ki-marke-modern { right: var(--rand); bottom: clamp(24px, 4vh, 40px); }
-.ki-marke-kontakt { right: var(--rand); bottom: 22px; z-index: 3; }
+.ki-rahmen > img { margin-bottom: 0; }
+.station .ki-rahmen { margin-bottom: 14px; }
+.ref .ki-rahmen { margin-bottom: 18px; }
+.ki-rahmen .ki-marke { right: 8px; bottom: 8px; }
+.ki-marke-ecke { right: 12px; bottom: 12px; }
+.ki-marke-strike { right: var(--rand); bottom: 18px; }
+.ki-marke-modern { right: var(--rand); bottom: 18px; }
+.ki-marke-kontakt { right: var(--rand); bottom: 18px; z-index: 3; }
 .held-ki {
   margin-top: 12px; text-wrap: balance;
   font-size: .92rem; font-weight: 600; color: var(--elfenbein); text-shadow: 0 1px 10px rgba(0, 0, 0, .8);
 }
-.ki-marke-still { position: static; display: inline-block; margin-right: 9px; vertical-align: 1px; text-shadow: none; }
+.ki-marke-still { position: static; display: inline-block; margin-right: 8px; vertical-align: 1px; padding: 3px 5px 2px; border: 1px solid rgba(242, 237, 227, .3); border-radius: 3px; text-shadow: none; }
 @media (max-width: 759px) {
-  .station .ki-rahmen { grid-row: 2 / span 2; }
-  .station .ki-rahmen .ki-marke { left: 4px; top: 4px; padding: 3px 5px 2px; font-size: .54rem; letter-spacing: .08em; }
+  .station .ki-rahmen { grid-row: 2 / span 2; align-self: start; margin: 0; }
+  .station .ki-rahmen .ki-marke { right: 4px; bottom: 4px; font-size: .5rem; letter-spacing: .06em; }
   .held-ki { font-size: .8rem; margin-top: 10px; }
 }
