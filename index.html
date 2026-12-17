@@ -44,6 +44,7 @@
           <span class="held-luecke" id="heldLuecke" aria-hidden="true"></span>
           <p class="held-text">Wir planen, bauen und warten Bowlingbahnen. Für Center, Hotels, Bars und Vereinsheime.</p>
           <p class="held-hinweis"><span class="rad" aria-hidden="true"></span>Scrollen Sie. Die Kugel rollt mit.</p>
+          <p class="held-ki"><span class="ki-marke ki-marke-still" aria-hidden="true">KI</span>Beispielseite. Fotos und Videos sind mit KI erstellt.</p>
         </div>
 
         <canvas id="kugelBild" aria-hidden="true"></canvas>
@@ -51,13 +52,19 @@
         <div class="stationen" id="stationen">
           <article class="station" data-meter="0" data-seite="links" aria-labelledby="st1">
             <p class="station-ort"><b>0,00 m</b> Foul-Linie</p>
-            <img src="bilder/planung.avif" alt="Ein Grundriss für ein Bowlingcenter mit acht Bahnen, daneben Lineal, Bleistift und ein Laser-Entfernungsmesser." width="719" height="900" loading="lazy">
+            <div class="ki-rahmen">
+              <img src="bilder/planung.avif" alt="KI-Bild: Ein Grundriss für ein Bowlingcenter mit acht Bahnen, daneben Lineal, Bleistift und ein Laser-Entfernungsmesser." width="719" height="900" loading="lazy">
+              <span class="ki-marke" aria-hidden="true">KI-Bild</span>
+            </div>
             <h2 id="st1">Planung</h2>
             <p>Hier fängt jede Bahn an: mit einer Linie auf dem Grundriss. Wir messen Ihre Halle aus, Boden, Decke und Stützen, und zeichnen, wie viele Bahnen hineinpassen. Theke, Sitzplätze und Fluchtwege gleich mit.</p>
           </article>
           <article class="station" data-meter="4.57" data-seite="rechts" aria-labelledby="st2">
             <p class="station-ort"><b>4,57 m</b> Die Pfeile</p>
-            <img src="bilder/montage.avif" alt="Hände in Arbeitshandschuhen setzen ein neues Bahnstück aus Ahorn ein, daneben ein eingelegter Pfeil." width="719" height="900" loading="lazy">
+            <div class="ki-rahmen">
+              <img src="bilder/montage.avif" alt="KI-Bild: Hände in Arbeitshandschuhen setzen ein neues Bahnstück aus Ahorn ein, daneben ein eingelegter Pfeil." width="719" height="900" loading="lazy">
+              <span class="ki-marke" aria-hidden="true">KI-Bild</span>
+            </div>
             <h2 id="st2">Bahnen</h2>
             <p>Die sieben Pfeile liegen genau 15 Fuß hinter der Foul-Linie. Gute Spieler zielen auf sie, nicht auf die Pins. Wir verlegen Bahnen aus Ahorn oder aus Kunststoff mit Holzbild. Kunststoff hält länger und muss nie abgeschliffen werden.</p>
           </article>
@@ -68,13 +75,19 @@
           </article>
           <article class="station" data-meter="12.19" data-seite="rechts" aria-labelledby="st4">
             <p class="station-ort"><b>12,19 m</b> Hier endet das Öl</p>
-            <img src="bilder/pflege.avif" alt="Eine Bahnpflegemaschine steht auf einer frisch geölten, glänzenden Bahn." width="719" height="900" loading="lazy">
+            <div class="ki-rahmen">
+              <img src="bilder/pflege.avif" alt="KI-Bild: Eine Bahnpflegemaschine steht auf einer frisch geölten, glänzenden Bahn." width="719" height="900" loading="lazy">
+              <span class="ki-marke" aria-hidden="true">KI-Bild</span>
+            </div>
             <h2 id="st4">Pflege</h2>
             <p>Bis hierhin ist die Bahn geölt. Auf dem Öl rutscht die Kugel, dahinter greift sie und biegt zur Mitte. Damit das jeden Abend gleich läuft, ölt eine Maschine die Bahnen nach festem Muster. Wir stellen sie ein und warten sie.</p>
           </article>
           <article class="station" data-meter="16.6" data-seite="links" aria-labelledby="st5">
             <p class="station-ort"><b>18,29 m</b> Die Pins</p>
-            <img src="bilder/pinsetter.avif" alt="Blick hinter das Pindeck: Zehn Pins hängen an Schnüren in einem Stahlgestell, eine Hand im Handschuh justiert ein Teil." width="719" height="900" loading="lazy">
+            <div class="ki-rahmen">
+              <img src="bilder/pinsetter.avif" alt="KI-Bild: Blick hinter das Pindeck: Zehn Pins hängen an Schnüren in einem Stahlgestell, eine Hand im Handschuh justiert ein Teil." width="719" height="900" loading="lazy">
+              <span class="ki-marke" aria-hidden="true">KI-Bild</span>
+            </div>
             <h2 id="st5">Pinsetter</h2>
             <p>Hinter den Pins arbeitet der Pinsetter. Wir bauen Maschinen mit Schnüren ein. Sie brauchen wenig Strom, kaum Wartung und stellen alle zehn Pins in wenigen Sekunden wieder auf.</p>
           </article>
@@ -107,9 +120,10 @@
     <!-- 2 Wiederholung: der Strike in Zeitlupe, Einzelbilder eines Videos -->
     <section id="strike" class="strike" data-szene="strike" data-bilder="120" aria-labelledby="strike-titel">
       <div class="strike-buehne">
-        <img class="strike-standbild" src="bilder/strike-start.avif" alt="Die rot marmorierte Kugel rollt in Bodenhöhe auf die zehn Pins zu, kurz vor dem Aufprall." width="1600" height="900" loading="lazy">
+        <img class="strike-standbild" src="bilder/strike-start.avif" alt="KI-Bild: Die rot marmorierte Kugel rollt in Bodenhöhe auf die zehn Pins zu, kurz vor dem Aufprall." width="1600" height="900" loading="lazy">
         <canvas id="strikeBild" aria-hidden="true"></canvas>
         <div class="strike-schleier" aria-hidden="true"></div>
+        <span class="ki-marke ki-marke-strike" aria-hidden="true">KI-Video</span>
         <p class="strike-marke" aria-hidden="true"><span class="punkt"></span>Wiederholung <span class="strike-zeit" id="strikeZeit">00:00,00</span></p>
         <h2 class="strike-wort" id="strike-titel">Strike</h2>
         <div class="strike-text" id="strikeText">
@@ -146,9 +160,10 @@
     <section id="modern" class="modern" data-szene="modern" aria-labelledby="modern-titel">
       <div class="modern-buehne">
         <div class="modern-bilder">
-          <img class="modern-alt" src="bilder/alt.avif" alt="Vorher: ein Bowlingcenter von 1989 mit braunem Teppich, orangefarbenen Plastikstühlen, Holzpaneelen und alten Röhrenmonitoren über den Bahnen." width="1920" height="1080" loading="lazy">
-          <img class="modern-neu" src="bilder/neu.avif" alt="Nachher: derselbe Raum mit hellen neuen Bahnen, flachen Bildschirmen, dunkler Akustikdecke mit Lichtbändern und roten Ledersofas." width="1920" height="1080" loading="lazy">
+          <img class="modern-alt" src="bilder/alt.avif" alt="KI-Bild: Vorher: ein Bowlingcenter von 1989 mit braunem Teppich, orangefarbenen Plastikstühlen, Holzpaneelen und alten Röhrenmonitoren über den Bahnen." width="1920" height="1080" loading="lazy">
+          <img class="modern-neu" src="bilder/neu.avif" alt="KI-Bild: Nachher: derselbe Raum mit hellen neuen Bahnen, flachen Bildschirmen, dunkler Akustikdecke mit Lichtbändern und roten Ledersofas." width="1920" height="1080" loading="lazy">
         </div>
+        <span class="ki-marke ki-marke-modern" aria-hidden="true">KI-Bilder</span>
         <span class="modern-jahr modern-jahr-alt" aria-hidden="true">1989</span>
         <span class="modern-jahr modern-jahr-neu" aria-hidden="true">Heute</span>
         <img class="modern-kugel maskiert" src="bilder/kugel.avif" style="--maske:url(bilder/kugel-maske.png)" alt="" width="640" height="640" aria-hidden="true">
@@ -176,8 +191,9 @@
         <p class="licht-hinweis">Oder mit Maus oder Finger über das Bild fahren.</p>
       </div>
       <div class="licht-bild" id="lichtBild">
-        <img src="bilder/licht-hell.avif" alt="Sechs Bahnen in hellem, neutralem Ligalicht, darüber Bildschirme und Lichtbänder." width="1920" height="1080" loading="lazy">
-        <img class="licht-uv" src="bilder/licht-uv.avif" alt="Dieselben Bahnen in Schwarzlicht: Sterne und Wirbel leuchten violett, türkis und pink auf dem Holz, die Pins strahlen bläulich." width="1920" height="1080" loading="lazy">
+        <img src="bilder/licht-hell.avif" alt="KI-Bild: Sechs Bahnen in hellem, neutralem Ligalicht, darüber Bildschirme und Lichtbänder." width="1920" height="1080" loading="lazy">
+        <span class="ki-marke ki-marke-ecke" aria-hidden="true">KI-Bilder</span>
+        <img class="licht-uv" src="bilder/licht-uv.avif" alt="KI-Bild: Dieselben Bahnen in Schwarzlicht: Sterne und Wirbel leuchten violett, türkis und pink auf dem Holz, die Pins strahlen bläulich." width="1920" height="1080" loading="lazy">
       </div>
     </section>
 
@@ -219,21 +235,30 @@
       <h2 id="ref-titel">Zuletzt gebaut</h2>
       <ul class="ref-liste">
         <li class="ref">
-          <img src="bilder/ref-familie.avif" alt="Ein helles Familienzentrum mit sechzehn Bahnen, Holzdecke, großen Fenstern und roten Sitzinseln, von der Galerie aus gesehen." width="799" height="1000" loading="lazy">
+          <div class="ki-rahmen">
+            <img src="bilder/ref-familie.avif" alt="KI-Bild: Ein helles Familienzentrum mit sechzehn Bahnen, Holzdecke, großen Fenstern und roten Sitzinseln, von der Galerie aus gesehen." width="799" height="1000" loading="lazy">
+            <span class="ki-marke" aria-hidden="true">KI-Bild</span>
+          </div>
           <p class="ref-zahl">16 Bahnen</p>
           <h3>Familienzentrum in Bielefeld</h3>
           <p class="ref-art">Neubau 2024, Turnierbahnen</p>
           <p>Mit Bumpern, die für Kinder auf Knopfdruck aus der Rinne kommen. Die Rampen für die Kleinsten stehen gleich an jeder Bahn.</p>
         </li>
         <li class="ref">
-          <img src="bilder/ref-keller.avif" alt="Ein Gewölbekeller aus Backstein mit zwei Bahnen, Messinglampen, einer kleinen Holztheke und zwei Ledersesseln." width="799" height="1000" loading="lazy">
+          <div class="ki-rahmen">
+            <img src="bilder/ref-keller.avif" alt="KI-Bild: Ein Gewölbekeller aus Backstein mit zwei Bahnen, Messinglampen, einer kleinen Holztheke und zwei Ledersesseln." width="799" height="1000" loading="lazy">
+            <span class="ki-marke" aria-hidden="true">KI-Bild</span>
+          </div>
           <p class="ref-zahl">2 Bahnen</p>
           <h3>Hotelkeller bei Detmold</h3>
           <p class="ref-art">Umbau 2025, Turnierbahnen</p>
           <p>Durch die Kellertür passte keine Maschine am Stück. Wir haben die Pinsetter in Teilen hinuntergetragen und unten zusammengebaut.</p>
         </li>
         <li class="ref">
-          <img src="bilder/ref-bar.avif" alt="Eine Bar in einer alten Backsteinhalle mit vier kurzen Bahnen, roten Lederbänken und einer langen Theke unter Messinglampen." width="799" height="1000" loading="lazy">
+          <div class="ki-rahmen">
+            <img src="bilder/ref-bar.avif" alt="KI-Bild: Eine Bar in einer alten Backsteinhalle mit vier kurzen Bahnen, roten Lederbänken und einer langen Theke unter Messinglampen." width="799" height="1000" loading="lazy">
+            <span class="ki-marke" aria-hidden="true">KI-Bild</span>
+          </div>
           <p class="ref-zahl">4 Bahnen</p>
           <h3>Bar in Osnabrück</h3>
           <p class="ref-art">Neubau 2023, Kompaktbahnen</p>
@@ -247,6 +272,7 @@
       <video class="kontakt-video" id="hallenVideo" muted loop playsinline preload="none" poster="bilder/nacht.avif" aria-hidden="true">
         <source src="wurf/halle.mp4" type="video/mp4">
       </video>
+      <span class="ki-marke ki-marke-kontakt" aria-hidden="true">KI-Video</span>
       <div class="kontakt-inhalt">
         <div class="kontakt-text">
           <h2 id="kontakt-titel">Erzählen Sie uns von Ihrer Halle.</h2>

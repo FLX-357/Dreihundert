@@ -18,4 +18,6 @@ Reines HTML, CSS und JavaScript, ohne Bibliotheken und ohne Build-Schritt. Bilde
 
 Bilder und Videos: KI-generiert mit Nano Banana 3 und Happy Wan über Higgsfield. Die Originale liegen in `_roh/` und gehören nicht auf den Server.
 
+Kennzeichnung nach Art. 50 KI-Verordnung: Eine Zeile im Startbild sagt, dass Fotos und Videos mit KI erstellt sind. Jedes realistische Bild und Video trägt dazu ein kleines Schild „KI-Bild“ oder „KI-Video“, und die Bildbeschreibungen beginnen mit „KI-Bild:“.
+
 Gebaut von [Felix Bettenworth](https://flx-357.github.io/PersonalWebsite-Neu/) mit Claude.

@@ -511,7 +511,8 @@ const bahn = (() => {
       const marke = (st.m - z.cam) * s, halt = Math.max(H * .38, st.h / 2 + 84);
       const y = marke + klemm(halt - marke, 0, 1.5 * s);
       let o;
-      if (schmal) o = glatt((z.by - (st.m - 1.1)) / .5) * (1 - glatt((z.by - (st.m + 1.7)) / .5));
+      // am Handy wie am Computer: erst nach dem ersten Scrollen, damit Titel und KI-Hinweis frei stehen
+      if (schmal) o = glatt((z.by - (st.m - 1.1)) / .5) * (1 - glatt((z.by - (st.m + 1.7)) / .5)) * anfang;
       else {
         const f = y / H;
         o = glatt((f - .06) / .14) * (1 - glatt((f - .66) / .16)) * anfang;

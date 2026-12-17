@@ -487,3 +487,30 @@ a { color: inherit; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
 }
+
+/* KI-Kennzeichnung: sichtbar oben und an jedem realistischen KI-Bild und Video (Art. 50 KI-Verordnung) */
+.ki-rahmen { position: relative; }
+.ki-marke {
+  position: absolute; z-index: 5;
+  padding: 5px 9px 4px; border-radius: 999px;
+  font: 700 .64rem/1 var(--text); letter-spacing: .14em; text-transform: uppercase; white-space: nowrap;
+  color: var(--elfenbein); background: rgba(15, 13, 12, .74);
+  border: 1px solid rgba(242, 237, 227, .24);
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+  pointer-events: none;
+}
+.ki-rahmen .ki-marke { left: 10px; top: 10px; }
+.ki-marke-ecke { left: 14px; top: 14px; }
+.ki-marke-strike { right: var(--rand); top: 84px; }
+.ki-marke-modern { right: var(--rand); bottom: clamp(24px, 4vh, 40px); }
+.ki-marke-kontakt { right: var(--rand); bottom: 22px; z-index: 3; }
+.held-ki {
+  margin-top: 12px; text-wrap: balance;
+  font-size: .92rem; font-weight: 600; color: var(--elfenbein); text-shadow: 0 1px 10px rgba(0, 0, 0, .8);
+}
+.ki-marke-still { position: static; display: inline-block; margin-right: 9px; vertical-align: 1px; text-shadow: none; }
+@media (max-width: 759px) {
+  .station .ki-rahmen { grid-row: 2 / span 2; }
+  .station .ki-rahmen .ki-marke { left: 4px; top: 4px; padding: 3px 5px 2px; font-size: .54rem; letter-spacing: .08em; }
+  .held-ki { font-size: .8rem; margin-top: 10px; }
+}
