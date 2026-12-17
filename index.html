@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dreihundert | Bowlinganlagen aus Herford</title>
+  <meta name="description" content="Dreihundert plant, baut und wartet Bowlingbahnen, Pinsetter, Scoring und Licht. Neubau und Modernisierung, Werkstatt in Herford. Eine Beispielseite.">
+  <meta name="theme-color" content="#0F0D0C">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23D2312A'/%3E%3Ccircle cx='12.4' cy='10.6' r='2.4' fill='%230F0D0C'/%3E%3Ccircle cx='19.4' cy='10.6' r='2.4' fill='%230F0D0C'/%3E%3Ccircle cx='15.2' cy='19.6' r='2.9' fill='%230F0D0C'/%3E%3C/svg%3E">
+  <link rel="preload" href="schriften/anybody.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="schriften/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="bilder/holz.avif" as="image">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#inhalt">Zum Inhalt springen</a>
+
+  <header class="kopf" id="kopf">
+    <a class="marke" href="#bahn" aria-label="Dreihundert, zum Anfang">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" class="kugel"/><circle cx="12.4" cy="10.6" r="2.4"/><circle cx="19.4" cy="10.6" r="2.4"/><circle cx="15.2" cy="19.6" r="2.9"/></svg>
+      <span>Dreihundert</span>
+    </a>
+    <nav aria-label="Hauptmenü">
+      <a href="#bahn">Die Bahn</a>
+      <a href="#ablauf">Ablauf</a>
+      <a href="#modern">Modernisierung</a>
+      <a href="#licht">Licht</a>
+      <a href="#platz">Platzbedarf</a>
+      <a href="#referenzen">Referenzen</a>
+    </nav>
+    <a class="knopf knopf-klein" href="#kontakt"><span class="lang">Projekt </span>anfragen</a>
+  </header>
+
+  <main id="inhalt">
+
+    <!-- 1 Die Bahn: Draufsicht, die Kugel rollt mit dem Scrollen bis zu den Pins -->
+    <section id="bahn" class="bahn" data-szene="bahn" aria-labelledby="titel">
+      <div class="bahn-buehne">
+        <canvas id="bahnBild" aria-hidden="true"></canvas>
+
+        <div class="held" id="held">
+          <p class="held-ober">Bowlinganlagen aus Herford, seit 1984</p>
+          <h1 id="titel"><span>Dreihundert</span></h1>
+          <span class="held-luecke" id="heldLuecke" aria-hidden="true"></span>
+          <p class="held-text">Wir planen, bauen und warten Bowlingbahnen. Für Center, Hotels, Bars und Vereinsheime.</p>
+          <p class="held-hinweis"><span class="rad" aria-hidden="true"></span>Scrollen Sie. Die Kugel rollt mit.</p>
+        </div>
+
+        <canvas id="kugelBild" aria-hidden="true"></canvas>
+
+        <div class="stationen" id="stationen">
+          <article class="station" data-meter="0" data-seite="links" aria-labelledby="st1">
+            <p class="station-ort"><b>0,00 m</b> Foul-Linie</p>
+            <img src="bilder/planung.avif" alt="Ein Grundriss für ein Bowlingcenter mit acht Bahnen, daneben Lineal, Bleistift und ein Laser-Entfernungsmesser." width="719" height="900" loading="lazy">
+            <h2 id="st1">Planung</h2>
+            <p>Hier fängt jede Bahn an: mit einer Linie auf dem Grundriss. Wir messen Ihre Halle aus, Boden, Decke und Stützen, und zeichnen, wie viele Bahnen hineinpassen. Theke, Sitzplätze und Fluchtwege gleich mit.</p>
+          </article>
+          <article class="station" data-meter="4.57" data-seite="rechts" aria-labelledby="st2">
+            <p class="station-ort"><b>4,57 m</b> Die Pfeile</p>
+            <img src="bilder/montage.avif" alt="Hände in Arbeitshandschuhen setzen ein neues Bahnstück aus Ahorn ein, daneben ein eingelegter Pfeil." width="719" height="900" loading="lazy">
+            <h2 id="st2">Bahnen</h2>
+            <p>Die sieben Pfeile liegen genau 15 Fuß hinter der Foul-Linie. Gute Spieler zielen auf sie, nicht auf die Pins. Wir verlegen Bahnen aus Ahorn oder aus Kunststoff mit Holzbild. Kunststoff hält länger und muss nie abgeschliffen werden.</p>
+          </article>
+          <article class="station station-ohne-bild" data-meter="8.4" data-seite="links" aria-labelledby="st3">
+            <p class="station-ort"><b>8,40 m</b> Halbzeit</p>
+            <h2 id="st3">Scoring</h2>
+            <p>Die Zahlen am Rand misst gerade unser Scoring mit: Tempo, Brett und Winkel jeder Kugel. Ihre Gäste sehen das Spiel auf dem Bildschirm, Ligaspieler werten es später am Handy aus.</p>
+          </article>
+          <article class="station" data-meter="12.19" data-seite="rechts" aria-labelledby="st4">
+            <p class="station-ort"><b>12,19 m</b> Hier endet das Öl</p>
+            <img src="bilder/pflege.avif" alt="Eine Bahnpflegemaschine steht auf einer frisch geölten, glänzenden Bahn." width="719" height="900" loading="lazy">
+            <h2 id="st4">Pflege</h2>
+            <p>Bis hierhin ist die Bahn geölt. Auf dem Öl rutscht die Kugel, dahinter greift sie und biegt zur Mitte. Damit das jeden Abend gleich läuft, ölt eine Maschine die Bahnen nach festem Muster. Wir stellen sie ein und warten sie.</p>
+          </article>
+          <article class="station" data-meter="16.6" data-seite="links" aria-labelledby="st5">
+            <p class="station-ort"><b>18,29 m</b> Die Pins</p>
+            <img src="bilder/pinsetter.avif" alt="Blick hinter das Pindeck: Zehn Pins hängen an Schnüren in einem Stahlgestell, eine Hand im Handschuh justiert ein Teil." width="719" height="900" loading="lazy">
+            <h2 id="st5">Pinsetter</h2>
+            <p>Hinter den Pins arbeitet der Pinsetter. Wir bauen Maschinen mit Schnüren ein. Sie brauchen wenig Strom, kaum Wartung und stellen alle zehn Pins in wenigen Sekunden wieder auf.</p>
+          </article>
+        </div>
+
+        <div class="messung" id="messung" aria-hidden="true">
+          <p class="messung-titel"><span class="punkt"></span>Live gemessen</p>
+          <dl>
+            <div><dt>Tempo</dt><dd><b id="mTempo">0,0</b> km/h</dd></div>
+            <div><dt>Brett</dt><dd><b id="mBrett">12</b></dd></div>
+            <div><dt>Strecke</dt><dd><b id="mStrecke">0,00</b> m</dd></div>
+            <div class="m-winkel"><dt>Winkel</dt><dd><b id="mWinkel">0,0</b>°</dd></div>
+          </dl>
+        </div>
+
+        <nav class="karte" id="karte" aria-label="Stationen auf der Bahn">
+          <span class="karte-linie" aria-hidden="true"><span class="karte-kugel" id="karteKugel"></span></span>
+          <ol>
+            <li><button type="button" data-ziel="-0.6">Anlauf</button></li>
+            <li><button type="button" data-ziel="0">Foul-Linie</button></li>
+            <li><button type="button" data-ziel="4.57">Pfeile</button></li>
+            <li><button type="button" data-ziel="8.4">Scoring</button></li>
+            <li><button type="button" data-ziel="12.19">Ölende</button></li>
+            <li><button type="button" data-ziel="16.6">Pins</button></li>
+          </ol>
+        </nav>
+      </div>
+    </section>
+
+    <!-- 2 Wiederholung: der Strike in Zeitlupe, Einzelbilder eines Videos -->
+    <section id="strike" class="strike" data-szene="strike" data-bilder="120" aria-labelledby="strike-titel">
+      <div class="strike-buehne">
+        <img class="strike-standbild" src="bilder/strike-start.avif" alt="Die rot marmorierte Kugel rollt in Bodenhöhe auf die zehn Pins zu, kurz vor dem Aufprall." width="1600" height="900" loading="lazy">
+        <canvas id="strikeBild" aria-hidden="true"></canvas>
+        <div class="strike-schleier" aria-hidden="true"></div>
+        <p class="strike-marke" aria-hidden="true"><span class="punkt"></span>Wiederholung <span class="strike-zeit" id="strikeZeit">00:00,00</span></p>
+        <h2 class="strike-wort" id="strike-titel">Strike</h2>
+        <div class="strike-text" id="strikeText">
+          <p>Zwölf Strikes in Folge ergeben 300 Punkte, das perfekte Spiel. Nach dieser Zahl heißen wir.</p>
+          <p class="strike-satz">An der Bahn soll es bei Ihnen nie liegen.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 Ablauf als Spielzettel: zehn Frames bis 300 -->
+    <section id="ablauf" class="ablauf" data-szene="ablauf" aria-labelledby="ablauf-titel">
+      <div class="ablauf-buehne">
+        <div class="ablauf-kopf">
+          <h2 id="ablauf-titel">Ihr Projekt in zehn Frames</h2>
+          <p>So läuft ein Neubau bei uns ab. Vom ersten Anruf bis zum ersten Wurf vergehen meist 14 bis 20 Wochen.</p>
+        </div>
+        <div class="zettel" id="zettel" aria-hidden="true"></div>
+        <ol class="frames" id="frames">
+          <li><span class="f-nr">Frame 1</span><span class="f-zeit">Tag 1</span><h3>Anruf</h3><p>Sie erzählen, was Sie vorhaben. Wir fragen nach Fläche, Budget und dem Tag, an dem eröffnet werden soll.</p></li>
+          <li><span class="f-nr">Frame 2</span><span class="f-zeit">Woche 1</span><h3>Besuch</h3><p>Wir kommen vorbei und messen auf: Länge, Stützen, Deckenhöhe, Strom, Boden. Danach wissen beide Seiten, was geht.</p></li>
+          <li><span class="f-nr">Frame 3</span><span class="f-zeit">Woche 2 bis 3</span><h3>Entwurf</h3><p>Sie bekommen einen Grundriss mit Bahnen, Theke und Sitzplätzen. Wir ändern ihn, bis er passt.</p></li>
+          <li><span class="f-nr">Frame 4</span><span class="f-zeit">Woche 4</span><h3>Angebot</h3><p>Ein Festpreis, aufgeteilt nach Bahnen, Technik und Montage. Ohne Posten, die später überraschen.</p></li>
+          <li><span class="f-nr">Frame 5</span><span class="f-zeit">Woche 5 bis 10</span><h3>Werkstatt</h3><p>Kappen, Kugelrücklauf und Anlaufflächen entstehen in unserer Werkstatt in Herford. Jede Maschine läuft dort zur Probe, bevor sie zu Ihnen fährt.</p></li>
+          <li><span class="f-nr">Frame 6</span><span class="f-zeit">Woche 11</span><h3>Unterbau</h3><p>Wir richten den Boden aus. Auf 18 Metern Bahn darf er höchstens einen Millimeter abweichen.</p></li>
+          <li><span class="f-nr">Frame 7</span><span class="f-zeit">Woche 12 bis 13</span><h3>Bahnen</h3><p>Montage von Bahnen, Rinnen und Rücklauf. Für ein Bahnpaar brauchen wir etwa zwei Tage.</p></li>
+          <li><span class="f-nr">Frame 8</span><span class="f-zeit">Woche 14</span><h3>Technik</h3><p>Pinsetter, Scoring, Licht und Ton werden angeschlossen und eingestellt.</p></li>
+          <li><span class="f-nr">Frame 9</span><span class="f-zeit">Woche 15</span><h3>Abnahme</h3><p>Wir vermessen jede Bahn, ölen sie ein und zeigen Ihrem Team, wie die Maschinen laufen.</p></li>
+          <li><span class="f-nr">Frame 10</span><span class="f-zeit">Woche 16</span><h3>Eröffnung</h3><p>Der erste Wurf gehört Ihnen. Danach sind wir per Fernwartung da, wenn einmal etwas klemmt.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 4 Modernisierung: die Kugel rollt quer durchs Bild und räumt auf -->
+    <section id="modern" class="modern" data-szene="modern" aria-labelledby="modern-titel">
+      <div class="modern-buehne">
+        <div class="modern-bilder">
+          <img class="modern-alt" src="bilder/alt.avif" alt="Vorher: ein Bowlingcenter von 1989 mit braunem Teppich, orangefarbenen Plastikstühlen, Holzpaneelen und alten Röhrenmonitoren über den Bahnen." width="1920" height="1080" loading="lazy">
+          <img class="modern-neu" src="bilder/neu.avif" alt="Nachher: derselbe Raum mit hellen neuen Bahnen, flachen Bildschirmen, dunkler Akustikdecke mit Lichtbändern und roten Ledersofas." width="1920" height="1080" loading="lazy">
+        </div>
+        <span class="modern-jahr modern-jahr-alt" aria-hidden="true">1989</span>
+        <span class="modern-jahr modern-jahr-neu" aria-hidden="true">Heute</span>
+        <img class="modern-kugel maskiert" src="bilder/kugel.avif" style="--maske:url(bilder/kugel-maske.png)" alt="" width="640" height="640" aria-hidden="true">
+        <div class="modern-text">
+          <h2 id="modern-titel">Modernisieren statt neu bauen</h2>
+          <p>Viele Center haben gute Bahnen unter einer müden Oberfläche. Wir tauschen, was alt ist, und behalten, was hält: neue Auflagen auf die alten Bahnen, Scoring auf Bildschirmen, Licht, Möbel. Der Betrieb läuft weiter, wir bauen Bahn für Bahn um.</p>
+          <dl class="modern-fakten">
+            <div><dt>Center in Paderborn</dt><dd>8 Bahnen</dd></div>
+            <div><dt>Umbau</dt><dd>6 Wochen</dd></div>
+            <div><dt>Davon geöffnet</dt><dd>5 Wochen</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 Licht: Schwarzlicht unter der Lampe -->
+    <section id="licht" class="licht" aria-labelledby="licht-titel">
+      <div class="licht-text">
+        <h2 id="licht-titel">Licht macht den Abend</h2>
+        <p>Unter der Woche spielt die Liga bei hellem Licht. Am Freitag kommt Schwarzlicht dazu: Die Bahnen leuchten, die Pins strahlen blau. Wir planen Licht, Bildschirme und Ton zusammen mit den Bahnen. Umgeschaltet wird mit einem Knopf an der Theke.</p>
+        <div class="schalter" role="group" aria-label="Lichtstimmung">
+          <button type="button" class="schalter-knopf" data-licht="liga" aria-pressed="true">Ligalicht</button>
+          <button type="button" class="schalter-knopf" data-licht="schwarz" aria-pressed="false">Schwarzlicht</button>
+        </div>
+        <p class="licht-hinweis">Oder mit Maus oder Finger über das Bild fahren.</p>
+      </div>
+      <div class="licht-bild" id="lichtBild">
+        <img src="bilder/licht-hell.avif" alt="Sechs Bahnen in hellem, neutralem Ligalicht, darüber Bildschirme und Lichtbänder." width="1920" height="1080" loading="lazy">
+        <img class="licht-uv" src="bilder/licht-uv.avif" alt="Dieselben Bahnen in Schwarzlicht: Sterne und Wirbel leuchten violett, türkis und pink auf dem Holz, die Pins strahlen bläulich." width="1920" height="1080" loading="lazy">
+      </div>
+    </section>
+
+    <!-- 6 Platzrechner -->
+    <section id="platz" class="platz" aria-labelledby="platz-titel">
+      <div class="platz-kopf">
+        <h2 id="platz-titel">Passt das in Ihre Halle?</h2>
+        <p>Stellen Sie ein, wie viele Bahnen Sie möchten. Wir rechnen grob aus, wie viel Platz Sie dafür brauchen.</p>
+      </div>
+      <div class="rechner">
+        <form class="rechner-eingabe" id="rechner" aria-label="Platzbedarf berechnen">
+          <div class="regler">
+            <label for="rBahnen">Bahnen</label>
+            <output id="rBahnenZahl" for="rBahnen">8</output>
+            <input type="range" id="rBahnen" min="2" max="24" step="2" value="8">
+          </div>
+          <fieldset class="bahnart">
+            <legend>Bahnart</legend>
+            <label><input type="radio" name="art" value="turnier" checked><span><b>Turnierbahn</b> 18,29 m, für Liga und Center</span></label>
+            <label><input type="radio" name="art" value="kompakt"><span><b>Kompaktbahn</b> 10 m, für Bars, Hotels und Keller</span></label>
+          </fieldset>
+          <dl class="rechner-werte" aria-live="polite">
+            <div><dt>Länge</dt><dd id="rLaenge">30 m</dd></div>
+            <div><dt>Breite</dt><dd id="rBreite">15 m</dd></div>
+            <div><dt>Fläche</dt><dd id="rFlaeche">450 m²</dd></div>
+            <div><dt>Montage</dt><dd id="rMontage">6 Wochen</dd></div>
+          </dl>
+          <p class="rechner-fuss">Richtwerte mit Sitzbereich, ohne Nebenräume. Die Decke sollte mindestens 2,80 m hoch sein. Genau wird es beim Aufmaß.</p>
+        </form>
+        <figure class="plan">
+          <svg id="plan" role="img" aria-labelledby="planText"></svg>
+          <figcaption id="planText">Grundriss von oben: 8 Turnierbahnen nebeneinander, mit Anlauf, Sitzbereich und Maschinenraum.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 7 Referenzen -->
+    <section id="referenzen" class="referenzen" aria-labelledby="ref-titel">
+      <h2 id="ref-titel">Zuletzt gebaut</h2>
+      <ul class="ref-liste">
+        <li class="ref">
+          <img src="bilder/ref-familie.avif" alt="Ein helles Familienzentrum mit sechzehn Bahnen, Holzdecke, großen Fenstern und roten Sitzinseln, von der Galerie aus gesehen." width="799" height="1000" loading="lazy">
+          <p class="ref-zahl">16 Bahnen</p>
+          <h3>Familienzentrum in Bielefeld</h3>
+          <p class="ref-art">Neubau 2024, Turnierbahnen</p>
+          <p>Mit Bumpern, die für Kinder auf Knopfdruck aus der Rinne kommen. Die Rampen für die Kleinsten stehen gleich an jeder Bahn.</p>
+        </li>
+        <li class="ref">
+          <img src="bilder/ref-keller.avif" alt="Ein Gewölbekeller aus Backstein mit zwei Bahnen, Messinglampen, einer kleinen Holztheke und zwei Ledersesseln." width="799" height="1000" loading="lazy">
+          <p class="ref-zahl">2 Bahnen</p>
+          <h3>Hotelkeller bei Detmold</h3>
+          <p class="ref-art">Umbau 2025, Turnierbahnen</p>
+          <p>Durch die Kellertür passte keine Maschine am Stück. Wir haben die Pinsetter in Teilen hinuntergetragen und unten zusammengebaut.</p>
+        </li>
+        <li class="ref">
+          <img src="bilder/ref-bar.avif" alt="Eine Bar in einer alten Backsteinhalle mit vier kurzen Bahnen, roten Lederbänken und einer langen Theke unter Messinglampen." width="799" height="1000" loading="lazy">
+          <p class="ref-zahl">4 Bahnen</p>
+          <h3>Bar in Osnabrück</h3>
+          <p class="ref-art">Neubau 2023, Kompaktbahnen</p>
+          <p>Kürzere Bahnen, damit die Theke daneben Platz hat. Gespielt wird mit leichteren Kugeln, auch mit einem Glas in der anderen Hand.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 8 Kontakt -->
+    <section id="kontakt" class="kontakt" aria-labelledby="kontakt-titel">
+      <video class="kontakt-video" id="hallenVideo" muted loop playsinline preload="none" poster="bilder/nacht.avif" aria-hidden="true">
+        <source src="wurf/halle.mp4" type="video/mp4">
+      </video>
+      <div class="kontakt-inhalt">
+        <div class="kontakt-text">
+          <h2 id="kontakt-titel">Erzählen Sie uns von Ihrer Halle.</h2>
+          <p class="kontakt-intro">Ein paar Zeilen reichen. Wir melden uns innerhalb von zwei Werktagen und sagen Ihnen ehrlich, ob Ihr Raum taugt.</p>
+          <div class="kontakt-raster">
+            <div>
+              <h3>Werkstatt und Ausstellung</h3>
+              <p>Kegelweg 3<br>32049 Herford</p>
+              <p>Zwei Bahnen zum Ausprobieren. Besuch nach Absprache.</p>
+            </div>
+            <div>
+              <h3>Störung?</h3>
+              <p>Unsere Technik schaltet sich rund um die Uhr per Fernwartung auf Ihre Maschinen. Ersatzteile liegen in Herford und sind meist am nächsten Morgen bei Ihnen.</p>
+            </div>
+          </div>
+        </div>
+
+        <form class="anfrage" id="anfrage" novalidate>
+          <h3>Projekt anfragen</h3>
+          <fieldset class="anliegen">
+            <legend>Worum geht es?</legend>
+            <label><input type="radio" name="anliegen" value="Neubau" checked><span>Neubau</span></label>
+            <label><input type="radio" name="anliegen" value="Modernisierung"><span>Modernisierung</span></label>
+            <label><input type="radio" name="anliegen" value="Service"><span>Service</span></label>
+          </fieldset>
+          <div class="feld">
+            <label for="fBahnen">Wie viele Bahnen?</label>
+            <select id="fBahnen" name="bahnen">
+              <option>Weiß ich noch nicht</option>
+              <option>2</option><option>4</option><option>6</option><option>8</option>
+              <option>10 bis 16</option><option>Mehr als 16</option>
+            </select>
+          </div>
+          <div class="feld">
+            <label for="fName">Ihr Name</label>
+            <input id="fName" name="name" type="text" autocomplete="name" required>
+            <p class="fehler" id="fNameFehler"></p>
+          </div>
+          <div class="feld">
+            <label for="fMail">E-Mail</label>
+            <input id="fMail" name="mail" type="email" autocomplete="email" required>
+            <p class="fehler" id="fMailFehler"></p>
+          </div>
+          <div class="feld">
+            <label for="fText">Was haben Sie vor?</label>
+            <textarea id="fText" name="text" rows="4" required placeholder="Zum Beispiel: Wir haben eine alte Lagerhalle, 32 mal 20 Meter, und denken an acht Bahnen mit Gastronomie."></textarea>
+            <p class="fehler" id="fTextFehler"></p>
+          </div>
+          <button class="knopf" type="submit">Anfrage senden</button>
+          <p class="anfrage-danke" id="anfrageDanke" role="status" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="fuss">
+    <p><b>Dreihundert gibt es nicht.</b> Diese Seite ist ein Beispiel von <a href="https://flx-357.github.io/PersonalWebsite-Neu/">Felix Bettenworth</a>. Bilder und Videos sind mit KI erstellt (Nano Banana 3 und Happy Wan über Higgsfield). Das Formular verschickt nichts.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
